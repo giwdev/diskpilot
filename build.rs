@@ -5,6 +5,7 @@ fn main() {
         let mut res = winresource::WindowsResource::new();
         res.set_icon("icon/diskpilot.ico");
         res.set("ProductName", "diskpilot");
+        res.set("LegalCopyright", "Copyright 2026 giwdev. Apache-2.0");
         res.set("FileDescription", "diskpilot - pemeriksa disk portable");
         if let Err(e) = res.compile() {
             println!("cargo:warning=ikon tidak ditanam: {e}");

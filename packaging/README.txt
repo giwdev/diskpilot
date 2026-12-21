@@ -54,3 +54,8 @@ Versi baris perintah (opsional)
   diskpilot-cli.exe undo
 Tambahkan --json untuk keluaran JSON. Temp Windows dan cache Windows Update
 butuh hak admin (Run as administrator).
+
+LISENSI
+-------
+Copyright 2026 giwdev. Apache License 2.0, lihat LICENSE dan NOTICE.
+Sumber: https://github.com/giwdev/diskpilot

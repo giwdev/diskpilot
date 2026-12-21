@@ -2,6 +2,11 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/), versi mengikuti [SemVer](https://semver.org/lang/id/).
 
+## [0.2.1] - 2026-12-22
+
+### Diubah
+- Lisensi diganti dari MIT ke Apache-2.0, dengan file `NOTICE` berisi pemilik hak cipta dan tautan sumber asli. Fitur aplikasi tidak berubah. Salinan 0.2.0 tetap berlisensi MIT.
+
 ## [0.2.0] - 2026-12-21
 
 ### Ditambahkan

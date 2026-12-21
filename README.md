@@ -161,12 +161,16 @@ Tampilan GUI diuji secara manual. Laporan bug dan tangkapan layar lewat Issues s
 
 ```text
 # naikkan version di Cargo.toml, catat di CHANGELOG.md, lalu:
-git tag v0.2.0
-git push origin v0.2.0
+git tag v0.2.1
+git push origin v0.2.1
 ```
 
-Workflow `release.yml` membangun exe, membuat `diskpilot-portable-v0.2.0.zip` beserta `.sha256`, dan melampirkannya ke GitHub Releases.
+Workflow `release.yml` membangun exe, membuat `diskpilot-portable-v0.2.1.zip` beserta `.sha256`, dan melampirkannya ke GitHub Releases.
 
 ## Lisensi
 
-[MIT](LICENSE)
+Copyright 2026 giwdev. Dilisensikan di bawah [Apache License 2.0](LICENSE).
+
+Anda boleh memakai, mengubah, dan membagikan ulang diskpilot, termasuk untuk keperluan komersial. Jika membagikan ulang kode atau aplikasinya, sertakan file [LICENSE](LICENSE), pertahankan keterangan di [NOTICE](NOTICE) (nama pembuat dan tautan ke repo ini), dan beri keterangan pada file yang Anda ubah.
+
+Versi 0.2.0 dirilis dengan lisensi MIT.

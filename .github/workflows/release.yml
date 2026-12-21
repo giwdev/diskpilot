@@ -25,7 +25,7 @@ jobs:
           $name = "diskpilot-portable-${{ github.ref_name }}"
           New-Item -ItemType Directory "out\$name" | Out-Null
           Copy-Item target\release\diskpilot.exe, target\release\diskpilot-cli.exe "out\$name\"
-          Copy-Item packaging\README.txt, LICENSE "out\$name\"
+          Copy-Item packaging\README.txt, LICENSE, NOTICE "out\$name\"
           Compress-Archive -Path "out\$name" -DestinationPath "out\$name.zip"
           (Get-FileHash "out\$name.zip" -Algorithm SHA256).Hash.ToLower() + "  $name.zip" | Out-File -Encoding ascii "out\$name.zip.sha256"
       - name: Publish

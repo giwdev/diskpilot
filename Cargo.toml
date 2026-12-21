@@ -1,10 +1,10 @@
 [package]
 name = "diskpilot"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 description = "Pemeriksa disk portable untuk Windows: duplikat, file beda versi, file terbesar. Hapus hanya ke Recycle Bin."
 build = "build.rs"
-license = "MIT"
+license = "Apache-2.0"
 readme = "README.md"
 keywords = ["duplicate", "disk", "cleaner", "windows", "egui"]
 categories = ["command-line-utilities", "filesystem"]
