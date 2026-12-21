@@ -1,0 +1,26 @@
+# Build
+/target
+
+# Paket portable: diunggah lewat GitHub Releases, bukan di-commit
+/dist
+
+# Data lokal aplikasi (indeks, catatan undo/hapus berisi path pribadi)
+data/
+*.sqlite3
+*.sqlite3-*
+
+# Laporan hasil pindai berisi path pribadi
+laporan-*.txt
+
+# Folder kerja alat lain
+/.impeccable
+/.freebuff
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Bahan publikasi pribadi (panduan upload, caption)
+/publikasi
